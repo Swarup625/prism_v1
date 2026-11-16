@@ -319,12 +319,13 @@ prism_v1/
 This project is licensed under the MIT License.
 
 ```bibtex
-@article{Swarup2026prism,
-  title={PRISM: A Post-Prediction Reliability Framework for Evidence-Guided Correction and Selective Abstention},
-  author={Swarup, Omm and Hiremath, Shrishail M.},
-  year={2026},
-  eprint={8345564},
-  archivePrefix={arXiv},
-  primaryClass={cs.NI},
+@misc{swarup2026prismpostpredictionreliabilityframework,
+      title={PRISM: A Post-Prediction Reliability Framework for Evidence-Guided Correction and Selective Abstention}, 
+      author={Omm Swarup and Shrishail M. Hiremath},
+      year={2026},
+      eprint={2611.18127},
+      archivePrefix={arXiv},
+      primaryClass={cs.NI},
+      url={https://arxiv.org/abs/2611.18127}, 
 }
 ```
